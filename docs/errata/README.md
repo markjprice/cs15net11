@@ -4,7 +4,7 @@ If you find any mistakes in the eleventh edition, *C# 15 and .NET 11 - Modern Cr
 
 > **Warning!** You must be signed in to your GitHub account to enable the **New issue** button, otherwise it will mislead you by saying *Issue creation is restricted in this repository*. All signed in GitHub users are allowed to create issues in my public repositories.
 
-[**Errata** (2 items)](errata.md): Typos, tool user interface and behavior changes, or mistakes in code that would cause a compilation error that prevents a successful build.
+[**Errata** (3 items)](errata.md): Typos, tool user interface and behavior changes, or mistakes in code that would cause a compilation error that prevents a successful build.
 
 [**Improvements** (1 item)](improvements.md): Changes to text or code that would improve the content. These are optional.
 
@@ -15,3 +15,4 @@ If you find any mistakes in the eleventh edition, *C# 15 and .NET 11 - Modern Cr
 Who|Errata|Improvements
 ---|---|---
 **Jan Hahne** / `janhahne` on Discord|1|0
+Lou via email|1|0

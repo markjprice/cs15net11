@@ -1,4 +1,4 @@
-**Errata** (2 items)
+**Errata** (3 items)
 
 If you find any mistakes, then please [raise an issue in this repository](https://github.com/markjprice/cs15net11/issues) or email me at markjprice (at) gmail.com.
 
@@ -6,6 +6,7 @@ If you find any mistakes, then please [raise an issue in this repository](https:
 
 - [Cover and pages 1, 12, 36](#cover-and-pages-1-12-36)
 - [Page 14 - Installing other extensions](#page-14---installing-other-extensions)
+- [Page 41 - Exercise 1.3 – Test your knowledge](#page-41---exercise-13--test-your-knowledge)
 
 # Cover and pages 1, 12, 36
 
@@ -34,3 +35,21 @@ This extension is not vital to complete the book so removing it until they deplo
 
 As they explain in the GitHub issue you linked to, this happens because the version of MSBuild shipped with 10.x and newer directly references that assembly (which causes problems when we want to load different versions of MSBuild than the one language server was built with). Work on this issue is being tracked by https://github.com/tintoy/msbuild-project-tools-server/issues/146. They have a solution but have not released the fix, yet (and they are making some changes to CI to hopefully catch this sort of problem if it comes up again in the future).
 
+# Page 41 - Exercise 1.3 – Test your knowledge
+
+> Thanks to Lou for emailing me about this issue on December 25, 2026.
+
+Questions 7. and 8. should be numbered 9. and 10, and there are two questions missing. I have added them here as 7. and 8.:
+
+1. Which of the three main code editors or IDEs discussed in this chapter is Windows-only, and which are cross-platform?
+2. What is the difference between the .NET SDK and the .NET Runtime?
+3. What is a `.csproj` file used for?
+4. What is a solution, and why might it contain more than one project?
+5. Why might you choose **Start Without Debugging** instead of **Start** when running a console app?
+6. What method is used as the entry point when you do not use top-level statements?
+7. What is the difference between a project-based C# app and a file-based C# app?
+8. What is the difference between LTS and STS releases of .NET?
+9. Why can C#, F#, and Visual Basic all be used to create applications that run on .NET?
+10. What information should you include when asking for help in a public programming forum or Discord channel?
+
+*Appendix A* contains all ten questions with suggested answers: https://github.com/markjprice/cs15net11/blob/main/docs/B37286_Appendix_A.pdf

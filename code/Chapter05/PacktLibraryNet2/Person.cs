@@ -71,7 +71,7 @@ public partial class Person : object
     bool includeUnits = true)
   {
     return string.Format(
-      format: "destination is {1}, speed is {2}, includeUnits is {3}",
+      format: "destination is {0}, speed is {1}, includeUnits is {2}",
       arg0: destination, 
       arg1: speed, 
       arg2: includeUnits);
